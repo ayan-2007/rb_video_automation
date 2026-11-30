@@ -1,0 +1,349 @@
+{
+  "id": "ep9_last_light",
+  "number": 9,
+  "title": "THE LAST LIGHT",
+  "singleVoice": "ref_narrator",
+  "mixStyle": "ref",
+  "lineGap": 0.1,
+  "bed": {
+    "file": "D:/pipeline/cache/ref/sep/htdemucs/elii/no_vocals.wav",
+    "underDb": 12.2,
+    "duckDb": 11.6
+  },
+  "rules": [
+    {
+      "n": 1,
+      "text": "Every boat that ever made it home to Gull Island followed one light.",
+      "card": "",
+      "keys": []
+    }
+  ],
+  "finalRule": {
+    "text": "Some lights guide ships. Some guide people home.",
+    "card": "",
+    "keys": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "music": "cine_suspense",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.55
+        }
+      ],
+      "items": [
+        {
+          "t": "line",
+          "id": "s1_w1",
+          "who": "milo",
+          "pre": 0.15,
+          "text": "Dad? Dad, can you hear me? The storm is getting worse.",
+          "sfx": [
+            {
+              "n": "static",
+              "at": 0.0,
+              "gain": 0.5
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s1_d1",
+          "who": "chef_bruno",
+          "muffle": true,
+          "text": "Can't see the rocks... keep the light on, Wren...",
+          "sfx": [
+            {
+              "n": "static",
+              "at": 0.0,
+              "gain": 0.6
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s1_n1",
+          "who": "narrator",
+          "text": "Every boat that ever made it home to Gull Island... followed one light."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "music": "cine_build",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.55
+        }
+      ],
+      "items": [
+        {
+          "t": "mark",
+          "id": "s2_strike",
+          "dur": 1.2,
+          "sfx": [
+            {
+              "n": "gong",
+              "at": 0.0,
+              "gain": 0.7
+            },
+            {
+              "n": "lamp_flicker",
+              "at": 0.3
+            },
+            {
+              "n": "whoosh_down",
+              "at": 0.5
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s2_w1",
+          "who": "milo",
+          "text": "No. No, no, no. Not tonight."
+        },
+        {
+          "t": "line",
+          "id": "s2_n1",
+          "who": "narrator",
+          "text": "The generator was at the very top of the tower. Two hundred steps... in the dark."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "music": "cine_build",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.5
+        }
+      ],
+      "items": [
+        {
+          "t": "mark",
+          "id": "s3_climb",
+          "dur": 1.4,
+          "sfx": [
+            {
+              "n": "footsteps_run",
+              "at": 0.0,
+              "dur": 1.3
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s3_w1",
+          "who": "milo",
+          "text": "Dad always said... when you're scared, count the steps."
+        },
+        {
+          "t": "line",
+          "id": "s3_w2",
+          "who": "milo",
+          "text": "One ninety-eight... one ninety-nine...",
+          "sfx": [
+            {
+              "n": "heartbeat",
+              "at": 0.0
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s3_w3",
+          "who": "milo",
+          "text": "Two hundred."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "music": "cine_climax",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.6
+        }
+      ],
+      "items": [
+        {
+          "t": "mark",
+          "id": "s4_crank",
+          "dur": 1.6,
+          "sfx": [
+            {
+              "n": "rope_pull",
+              "at": 0.1
+            },
+            {
+              "n": "rope_pull",
+              "at": 0.7
+            },
+            {
+              "n": "rope_pull",
+              "at": 1.3
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s4_w1",
+          "who": "milo",
+          "text": "Come on... come on... COME ON!"
+        },
+        {
+          "t": "mark",
+          "id": "s4_ignite",
+          "dur": 1.8,
+          "sfx": [
+            {
+              "n": "lamp_flicker",
+              "at": 0.0
+            },
+            {
+              "n": "warm_glow",
+              "at": 0.5
+            },
+            {
+              "n": "shimmer_flash",
+              "at": 0.6
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s4_d1",
+          "who": "chef_bruno",
+          "muffle": true,
+          "music": "cine_swell",
+          "text": "I see it. Wren... I see the light!",
+          "sfx": [
+            {
+              "n": "static",
+              "at": 0.0,
+              "gain": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "music": "cine_emotional",
+      "items": [
+        {
+          "t": "line",
+          "id": "s5_d1",
+          "who": "chef_bruno",
+          "muffle": true,
+          "text": "Your mom used to keep this light on for me. Every single night."
+        },
+        {
+          "t": "line",
+          "id": "s5_d2",
+          "who": "chef_bruno",
+          "muffle": true,
+          "text": "Tonight... you did."
+        },
+        {
+          "t": "line",
+          "id": "s5_w1",
+          "who": "milo",
+          "text": "Then come home, Dad. I'll keep it burning."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "music": "cine_dawn",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.2
+        }
+      ],
+      "items": [
+        {
+          "t": "mark",
+          "id": "s6_dock",
+          "dur": 1.6,
+          "sfx": [
+            {
+              "n": "birds",
+              "at": 0.3,
+              "gain": 0.5
+            },
+            {
+              "n": "footsteps_run",
+              "at": 0.6,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s6_d1",
+          "who": "chef_bruno",
+          "text": "There's my lighthouse keeper."
+        },
+        {
+          "t": "mark",
+          "id": "s6_hug",
+          "dur": 1.2,
+          "sfx": [
+            {
+              "n": "cloth",
+              "at": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "music": "cine_emotional",
+      "items": [
+        {
+          "t": "line",
+          "id": "s7_n1",
+          "who": "narrator",
+          "text": "Some lights guide ships. Some guide people home."
+        },
+        {
+          "t": "line",
+          "id": "s7_n2",
+          "who": "narrator",
+          "music": "cine_suspense",
+          "text": "And somewhere out there tonight... someone is still looking for yours."
+        },
+        {
+          "t": "mark",
+          "id": "s7_end",
+          "dur": 1.3,
+          "sfx": [
+            {
+              "n": "hollow_note",
+              "at": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ep1_cell_that_grew",
+  "number": 1,
+  "title": "THE CELL THAT GREW",
+  "rules": [
+    { "n": 1, "text": "In this town, if you break a promise, a jail cell grows around you.", "card": "If you BREAK A PROMISE, a JAIL CELL grows around you.", "keys": ["BREAK", "PROMISE,", "JAIL", "CELL"] },
+    { "n": 2, "text": "In this town, the cell has no lock.", "card": "The cell has NO LOCK.", "keys": ["NO", "LOCK."] },
+    { "n": 3, "text": "In this town, a cell opens only when someone keeps your promise for you.", "card": "A cell opens only when SOMEONE KEEPS YOUR PROMISE for you.", "keys": ["SOMEONE", "KEEPS", "YOUR", "PROMISE"] }
+  ],
+  "finalRule": { "text": "In this town, if you watch to the end, you promise to come back tomorrow.", "card": "PROMISE YOU'LL COME BACK", "keys": ["PROMISE", "COME", "BACK"] },
+  "scenes": [
+    {
+      "id": "s1", "music": "mystery",
+      "beds": [{ "n": "tick_bed", "from": "sceneStart", "dur": "scene", "gain": 0.35 }],
+      "items": [
+        { "t": "line", "id": "s1_n1", "who": "narrator", "pre": 0.25, "rate": 1.06, "card": 1, "text": "In this town, if you break a promise... a jail cell grows around you." },
+        { "t": "mark", "id": "s1_out", "dur": 0.35, "sfx": [{ "n": "whip", "at": 0.05 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "playful",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.35 }, { "n": "footsteps", "from": "sceneStart", "dur": "scene", "gain": 0.5 }],
+      "items": [
+        { "t": "mark", "id": "s2_walk", "dur": 0.65 },
+        { "t": "line", "id": "s2_m1", "who": "milo", "rate": 1.08, "text": "Okay. I promised my little sister I'd be home by sunset." },
+        { "t": "line", "id": "s2_m2", "who": "milo", "rate": 1.08, "text": "Just one quick stop first." },
+        { "t": "mark", "id": "s2_out", "dur": 0.3, "sfx": [{ "n": "zoom_punch", "at": 0.05 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "playful_arcade",
+      "beds": [{ "n": "arcade", "from": "sceneStart", "dur": "scene", "gain": 0.4 }],
+      "items": [
+        { "t": "line", "id": "s3_m1", "who": "milo", "rate": 1.08, "text": "One more game. Just one!", "pre": 0.25, "sfx": [{ "n": "button_mash", "at": -0.2, "dur": 2.2, "gain": 0.6 }] },
+        { "t": "mark", "id": "s3_watch", "dur": 0.95, "sfx": [{ "n": "watch_alarm", "at": 0.38 }] },
+        { "t": "line", "id": "s3_m2", "who": "milo", "text": "...Oh no.", "rate": 1.04 },
+        { "t": "mark", "id": "s3_cell", "dur": 1.55, "music": "drone", "sfx": [{ "n": "gong", "at": 0.0 }, { "n": "chime_seq", "at": 0.08, "count": 12, "step": 0.055 }, { "n": "static", "at": 0.0 }, { "n": "bar_clank", "at": 1.1 }] },
+        { "t": "mark", "id": "s3_out", "dur": 0.28, "sfx": [{ "n": "glitch", "at": 0.04 }] }
+      ]
+    },
+    {
+      "id": "s4", "music": "drone",
+      "beds": [{ "n": "metal_hum", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "line", "id": "s4_m1", "who": "milo", "pre": 0.14, "rate": 1.08, "text": "Let me out! My sister is waiting!", "sfx": [{ "n": "bar_rattle", "at": 0.0 }] },
+        { "t": "line", "id": "s4_o1", "who": "officer_pip", "rate": 1.08, "text": "Don't bother. There's no lock." },
+        { "t": "line", "id": "s4_n2", "who": "narrator", "rate": 1.08, "card": 2, "text": "In this town, the cell has no lock." },
+        { "t": "line", "id": "s4_m2", "who": "milo", "rate": 1.08, "text": "Then why can't I leave?", "sfx": [{ "n": "door_creak", "at": -0.15 }] },
+        { "t": "line", "id": "s4_o2", "who": "officer_pip", "rate": 1.06, "music": "sad_piano", "text": "Because the cell isn't holding you. It's holding your promise." },
+        { "t": "mark", "id": "s4_door", "dur": 1.05, "sfx": [{ "n": "door_creak", "at": 0.08 }, { "n": "barrier_thud", "at": 0.62 }] }
+      ]
+    },
+    {
+      "id": "s5", "music": "sad_piano",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "sfx": [{ "n": "church_bell", "from": "sceneStart", "at": 0.25, "gain": 0.35 }],
+      "items": [
+        { "t": "mark", "id": "s5_wide", "dur": 0.5 },
+        { "t": "line", "id": "s5_m1", "who": "milo", "rate": 1.08, "text": "How long have you been in there?" },
+        { "t": "line", "id": "s5_g1", "who": "grandma_dot", "rate": 1.12, "text": "Thirty years, dear. I promised my son I'd blow out his candles every birthday." },
+        { "t": "line", "id": "s5_g2", "who": "grandma_dot", "rate": 1.12, "text": "And one year... I was too scared to come." },
+        { "t": "line", "id": "s5_m2", "who": "milo", "rate": 1.08, "text": "Then why hasn't anyone..." },
+        { "t": "line", "id": "s5_g3", "who": "grandma_dot", "rate": 1.12, "text": "Some promises can only be kept by someone else." },
+        { "t": "line", "id": "s5_n3", "who": "narrator", "rate": 1.1, "card": 3, "text": "In this town, a cell opens only when someone keeps your promise for you.", "sfx": [{ "n": "heartbeat", "at": 0.0 }] },
+        { "t": "mark", "id": "s5_out", "dur": 0.25 }
+      ]
+    },
+    {
+      "id": "s6", "music": "sad_piano",
+      "items": [
+        { "t": "line", "id": "s6_m1", "who": "milo", "rate": 1.08, "text": "Sir! She's still waiting for you!" },
+        { "t": "mark", "id": "s6_walk", "dur": 1.25, "sfx": [{ "n": "footsteps_slow", "at": 0.0, "dur": 1.0 }, { "n": "cloth", "at": 1.05 }] },
+        { "t": "line", "id": "s6_y1", "who": "mayor_bramble", "rate": 1.12, "text": "...Every year I bring this cake. I never could blow them out alone." },
+        { "t": "mark", "id": "s6_candles", "dur": 1.75, "sfx": [
+          { "n": "candle_pop", "at": 0.15 }, { "n": "candle_pop", "at": 0.42 }, { "n": "candle_pop", "at": 0.69 },
+          { "n": "candle_pop", "at": 0.96 }, { "n": "candle_pop", "at": 1.23 }, { "n": "candle_pop", "at": 1.50 } ] },
+        { "t": "mark", "id": "s6_silence", "dur": 0.75, "musicOut": true },
+        { "t": "line", "id": "s6_y2", "who": "mayor_bramble", "rate": 1.1, "text": "I'm keeping it, Mom. Your promise.", "sfx": [{ "n": "warm_glow", "at": 0.25 }] },
+        { "t": "line", "id": "s6_g1", "who": "grandma_dot", "rate": 1.1, "music": "warm_swell", "text": "Happy birthday, my boy." },
+        { "t": "mark", "id": "s6_blow", "dur": 0.65, "sfx": [{ "n": "breath_blow", "at": 0.05 }] },
+        { "t": "mark", "id": "s6_dissolve", "dur": 1.5, "sfx": [{ "n": "bell_cluster", "at": 0.0 }, { "n": "sparkle_up", "at": 0.08 }, { "n": "shimmer_flash", "at": 1.35 }] }
+      ]
+    },
+    {
+      "id": "s7", "music": "warm_swell",
+      "items": [
+        { "t": "mark", "id": "s7_hug", "dur": 1.2 },
+        { "t": "line", "id": "s7_g1", "who": "grandma_dot", "rate": 1.12, "text": "Now then. Who made your promise?" },
+        { "t": "line", "id": "s7_m1", "who": "milo", "rate": 1.08, "text": "My little sister. Home by sunset." },
+        { "t": "line", "id": "s7_g2", "who": "grandma_dot", "rate": 1.12, "text": "Then I'll keep it for you. I'm coming with you. She'll hear it from me." },
+        { "t": "mark", "id": "s7_free", "dur": 1.3, "sfx": [{ "n": "bell_cluster", "at": 0.0, "gain": 0.8 }, { "n": "sparkle_up", "at": 0.08 }, { "n": "footsteps_run", "at": 0.72, "dur": 0.58 }] },
+        { "t": "line", "id": "s7_n4", "who": "narrator", "rate": 1.08, "music": "eerie", "text": "In this town, if you watch to the end... you promise to come back tomorrow." },
+        { "t": "mark", "id": "s7_bars", "dur": 0.8, "sfx": [{ "n": "whoosh", "at": 0.0 }, { "n": "chime_seq", "at": 0.05, "count": 8, "step": 0.045, "gain": 0.7 }] },
+        { "t": "mark", "id": "s7_final", "dur": 1.75, "finalCard": true, "sfx": [{ "n": "bell_note", "at": 0.25 }, { "n": "clock_tick", "at": 1.15 }, { "n": "clock_tick", "at": 1.55 }] }
+      ]
+    }
+  ]
+}

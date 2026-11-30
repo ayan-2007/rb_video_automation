@@ -1,0 +1,80 @@
+{
+  "id": "ep11_midnight_train",
+  "number": 11,
+  "title": "THE MIDNIGHT TRAIN",
+  "singleVoice": "ref_narrator",
+  "mixStyle": "ref",
+  "lineGap": 0.1,
+  "bed": {
+    "file": "D:/pipeline/cache/ref/sep/htdemucs/elii/no_vocals.wav",
+    "underDb": 12.2,
+    "duckDb": 11.6
+  },
+  "rules": [
+    { "n": 1, "text": "No train runs after midnight. If one stops for you, never get on.", "card": "", "keys": [] }
+  ],
+  "finalRule": { "text": "Tomorrow, the train comes back for her.", "card": "", "keys": [] },
+  "scenes": [
+    {
+      "id": "s1",
+      "music": "cine_suspense",
+      "beds": [{ "n": "lamp_hum", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "line", "id": "s1_j1", "who": "toby", "pre": 0.15, "text": "Grandpa promised he'd be on the last train." },
+        { "t": "line", "id": "s1_n1", "who": "narrator", "text": "In this town, no train runs after midnight. And if one ever stops for you... never get on.", "drop": true, "sfx": [{ "n": "soft_bell", "at": 0.2, "gain": 0.6 }] }
+      ]
+    },
+    {
+      "id": "s2",
+      "music": "cine_build",
+      "items": [
+        { "t": "mark", "id": "s2_arrive", "dur": 2.0, "sfx": [{ "n": "lamp_flicker", "at": 0.0 }, { "n": "drone", "at": 0.1, "gain": 0.6 }, { "n": "whoosh_down", "at": 0.6 }] },
+        { "t": "line", "id": "s2_n1", "who": "narrator", "text": "At one minute past twelve, a train with no driver rolled in. And the doors opened by themselves.", "sfx": [{ "n": "plank_slide", "at": 2.6, "gain": 0.7 }] }
+      ]
+    },
+    {
+      "id": "s3",
+      "music": "cine_emotional",
+      "items": [
+        { "t": "line", "id": "s3_g1", "who": "mayor_bramble", "text": "There's my girl. Hop on, kiddo. It's warm in here." },
+        { "t": "line", "id": "s3_j1", "who": "toby", "text": "Grandpa? But you..." },
+        { "t": "line", "id": "s3_n1", "who": "narrator", "text": "Juno's grandpa had been gone for a year. She didn't care. She stepped toward the doors.", "drop": true, "sfx": [{ "n": "footsteps_soft", "at": 2.4, "dur": 1.2 }] }
+      ]
+    },
+    {
+      "id": "s4",
+      "music": "cine_climax",
+      "items": [
+        { "t": "mark", "id": "s4_turn", "dur": 1.2, "sfx": [{ "n": "glitch", "at": 0.0, "gain": 0.6 }, { "n": "string_sting", "at": 0.2 }] },
+        { "t": "line", "id": "s4_n1", "who": "narrator", "text": "Behind him, every passenger turned their head. At the same time.", "sfx": [{ "n": "shadow_click", "at": 1.6 }] },
+        { "t": "line", "id": "s4_g1", "who": "mayor_bramble", "text": "No! Stay back, Juno!", "drop": true },
+        { "t": "mark", "id": "s4_slam", "dur": 1.1, "sfx": [{ "n": "barrier_thud", "at": 0.05 }, { "n": "whoosh_down", "at": 0.3 }] }
+      ]
+    },
+    {
+      "id": "s5",
+      "music": "cine_emotional",
+      "items": [
+        { "t": "line", "id": "s5_j1", "who": "toby", "text": "Grandpa, wait! Don't go!", "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 1.6, "gain": 0.6 }] },
+        { "t": "line", "id": "s5_n1", "who": "narrator", "text": "He hadn't come to take her home. He came to send her home.", "sfx": [{ "n": "sad_piano", "at": 0.3, "gain": 0.5 }] },
+        { "t": "mark", "id": "s5_gone", "dur": 1.2, "sfx": [{ "n": "wind", "at": 0.0, "dur": 1.2, "gain": 0.4 }] }
+      ]
+    },
+    {
+      "id": "s6",
+      "music": "cine_suspense",
+      "items": [
+        { "t": "mark", "id": "s6_hand", "dur": 1.0, "sfx": [{ "n": "paper_flap", "at": 0.2 }] },
+        { "t": "line", "id": "s6_n1", "who": "narrator", "music": "cine_void", "text": "Then Juno looked down. In her hand was a ticket. One passenger. Juno. Tomorrow, twelve oh one.", "drop": true, "sfx": [{ "n": "hollow_note", "at": 1.2 }] }
+      ]
+    },
+    {
+      "id": "s7",
+      "music": "cine_suspense",
+      "items": [
+        { "t": "line", "id": "s7_n1", "who": "narrator", "text": "Tomorrow, the train comes back for her. And this time, Grandpa won't be there to stop her.", "sfx": [{ "n": "riser", "at": 1.8, "gain": 0.5 }] },
+        { "t": "mark", "id": "s7_end", "dur": 1.8, "sfx": [{ "n": "soft_bell", "at": 0.3, "gain": 0.7 }, { "n": "drone", "at": 0.4, "gain": 0.5 }] }
+      ]
+    }
+  ]
+}

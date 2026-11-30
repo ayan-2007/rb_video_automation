@@ -1,0 +1,82 @@
+{
+  "id": "ep6_dont_turn_around",
+  "number": 6,
+  "title": "DON'T TURN AROUND",
+  "singleVoice": "narrator",
+  "rules": [
+    { "n": 1, "text": "In this town, when the first snow falls, if someone behind you calls your name, you never turn around.", "card": "", "keys": [] }
+  ],
+  "finalRule": { "text": "In this town, nobody who turned ever says what they saw, because some goodbyes are only yours.", "card": "", "keys": [] },
+  "scenes": [
+    {
+      "id": "s1", "music": "cine_suspense",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.45 }],
+      "items": [
+        { "t": "line", "id": "s1_t1", "who": "toby", "pre": 0.15, "text": "Milo... don't move. Someone behind you just said your name." },
+        { "t": "line", "id": "s1_m1", "who": "milo", "text": "I know. Keep walking. Don't. Look. Back.", "sfx": [{ "n": "heartbeat", "at": 0.2 }] },
+        { "t": "line", "id": "s1_n1", "who": "narrator", "text": "In this town, when the first snow falls... if someone behind you calls your name, you never turn around.", "sfx": [{ "n": "hollow_note", "at": 0.3, "gain": 0.7 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "cine_suspense",
+      "beds": [{ "n": "footsteps_slow", "from": "sceneStart", "dur": "scene", "gain": 0.35 }],
+      "items": [
+        { "t": "mark", "id": "s2_lanterns", "dur": 1.3, "sfx": [{ "n": "lamp_flicker", "at": 0.1 }, { "n": "lamp_flicker", "at": 0.55 }, { "n": "lamp_flicker", "at": 1.0 }] },
+        { "t": "line", "id": "s2_n1", "who": "narrator", "text": "Nobody who turned has ever said what they saw." },
+        { "t": "line", "id": "s2_s1", "who": "sam", "music": "cine_build", "text": "Milo...", "sfx": [{ "n": "string_sting", "at": 0.0, "gain": 0.7 }] },
+        { "t": "line", "id": "s2_t1", "who": "toby", "text": "It's getting closer!" },
+        { "t": "line", "id": "s2_m1", "who": "milo", "text": "Run home, Toby. I'll be right behind you." },
+        { "t": "mark", "id": "s2_run", "dur": 1.0, "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 0.9 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "cine_build",
+      "items": [
+        { "t": "line", "id": "s3_s1", "who": "sam", "text": "You still sleep with the hall light on." },
+        { "t": "line", "id": "s3_m1", "who": "milo", "text": "...How do you know that?", "sfx": [{ "n": "heartbeat", "at": 0.0 }] },
+        { "t": "line", "id": "s3_s2", "who": "sam", "text": "Because I'm the one who left it on for you. Every night." },
+        { "t": "line", "id": "s3_m2", "who": "milo", "rate": 0.92, "music": "cine_void", "text": "...Sam?" },
+        { "t": "line", "id": "s3_n1", "who": "narrator", "music": "cine_build", "text": "Milo's big brother left on the night of the first snow. One year ago tonight." }
+      ]
+    },
+    {
+      "id": "s4", "music": "cine_build",
+      "items": [
+        { "t": "line", "id": "s4_m1", "who": "milo", "text": "If I turn around... will you take me with you?" },
+        { "t": "line", "id": "s4_s1", "who": "sam", "text": "No. I just never got to say goodbye." },
+        { "t": "line", "id": "s4_m2", "who": "milo", "text": "Then why is everyone so scared to turn?" },
+        { "t": "line", "id": "s4_s2", "who": "sam", "text": "Because the ones who turn... have to let go." },
+        { "t": "mark", "id": "s4_turn", "dur": 2.3, "music": "cine_void", "sfx": [{ "n": "footsteps_soft", "at": 0.3, "dur": 0.8 }, { "n": "heartbeat", "at": 0.5 }, { "n": "gong", "at": 2.1, "gain": 0.8 }] }
+      ]
+    },
+    {
+      "id": "s5", "music": "cine_emotional",
+      "items": [
+        { "t": "line", "id": "s5_s1", "who": "sam", "text": "Hey, little brother. You got taller." },
+        { "t": "line", "id": "s5_m1", "who": "milo", "rate": 0.95, "text": "I never said goodbye. I was so mad at you for leaving.", "sfx": [{ "n": "tear_chime", "at": 1.0, "gain": 0.6 }] },
+        { "t": "line", "id": "s5_s2", "who": "sam", "text": "I know. I heard everything you told my empty room." },
+        { "t": "line", "id": "s5_m2", "who": "milo", "rate": 0.95, "text": "Don't go. Please." },
+        { "t": "line", "id": "s5_s3", "who": "sam", "text": "I have to. And you have to stop waiting on this bridge." }
+      ]
+    },
+    {
+      "id": "s6", "music": "cine_swell",
+      "items": [
+        { "t": "mark", "id": "s6_hug", "dur": 0.9, "sfx": [{ "n": "cloth", "at": 0.1 }] },
+        { "t": "line", "id": "s6_s1", "who": "sam", "text": "Turn the hall light off, Milo. You're not scared anymore." },
+        { "t": "mark", "id": "s6_dissolve", "dur": 2.4, "sfx": [{ "n": "warm_glow", "at": 0.0 }, { "n": "shimmer_flash", "at": 0.7 }, { "n": "warm_chime", "at": 1.3, "gain": 0.7 }] },
+        { "t": "line", "id": "s6_m1", "who": "milo", "text": "...Goodbye, Sam." }
+      ]
+    },
+    {
+      "id": "s7", "music": "cine_emotional",
+      "items": [
+        { "t": "line", "id": "s7_t1", "who": "toby", "pre": 0.2, "text": "You turned around?! What did you see?", "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 0.5 }] },
+        { "t": "line", "id": "s7_m1", "who": "milo", "text": "Someone who loved me." },
+        { "t": "line", "id": "s7_n1", "who": "narrator", "text": "In this town, nobody who turned ever says what they saw... because some goodbyes are only yours." },
+        { "t": "line", "id": "s7_x1", "who": "the_architect", "music": "cine_suspense", "text": "Toby...", "sfx": [{ "n": "string_sting", "at": 0.0 }] },
+        { "t": "mark", "id": "s7_end", "dur": 1.1, "sfx": [{ "n": "heartbeat", "at": 0.1 }] }
+      ]
+    }
+  ]
+}

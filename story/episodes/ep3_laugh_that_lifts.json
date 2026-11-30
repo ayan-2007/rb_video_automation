@@ -1,0 +1,92 @@
+{
+  "id": "ep3_laugh_that_lifts",
+  "number": 3,
+  "title": "THE LAUGH THAT LIFTS",
+  "rules": [
+    { "n": 1, "text": "In this town, if you laugh, you float a little higher.", "card": "If you LAUGH, you FLOAT a little higher.", "keys": ["LAUGH,", "FLOAT"] },
+    { "n": 2, "text": "In this town, if you cry, you sink back down.", "card": "If you CRY, you SINK back down.", "keys": ["CRY,", "SINK"] },
+    { "n": 3, "text": "In this town, if you hold someone's hand, you share their weight.", "card": "If you HOLD SOMEONE'S HAND, you SHARE THEIR WEIGHT.", "keys": ["HOLD", "SOMEONE'S", "HAND,", "SHARE", "THEIR", "WEIGHT."] }
+  ],
+  "finalRule": { "text": "In this town, if you watch to the end, you float for one more video.", "card": "FLOAT FOR ONE MORE.", "keys": ["FLOAT", "ONE", "MORE."] },
+  "scenes": [
+    {
+      "id": "s1", "music": "wonder_light",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "line", "id": "s1_n1", "who": "narrator", "pre": 0.3, "card": 1, "text": "In this town, if you laugh... you float a little higher.", "sfx": [{ "n": "float_chime", "at": 0.0 }, { "n": "float_chime", "at": 0.9, "pitch": 1.12 }] },
+        { "t": "line", "id": "s1_k0", "who": "toby", "text": "Hahaha! Hehehe!", "bg": { "with": "s1_n1", "at": 0.6 }, "gain": 0.45, "noCaption": true },
+        { "t": "mark", "id": "s1_out", "dur": 0.45, "sfx": [{ "n": "whoosh_down", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "playful",
+      "beds": [{ "n": "birds", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "line", "id": "s2_k1", "who": "toby", "pre": 0.2, "text": "Why can't you trust stairs?" },
+        { "t": "line", "id": "s2_m1", "who": "milo", "text": "Why?" },
+        { "t": "line", "id": "s2_k2", "who": "toby", "text": "They're always up to something!", "sfx": [{ "n": "rimshot", "at": 0.0, "from": "end" }] },
+        { "t": "line", "id": "s2_m2", "who": "milo", "text": "Ha! That's terrible! Ha ha ha!", "sfx": [{ "n": "float_chime", "at": 0.1 }, { "n": "float_chime", "at": 0.7, "pitch": 1.12 }, { "n": "float_chime", "at": 1.3, "pitch": 1.26 }] },
+        { "t": "mark", "id": "s2_bounce", "dur": 1.8, "sfx": [{ "n": "boing", "at": 0.15 }, { "n": "boing", "at": 0.75, "pitch": 1.1 }, { "n": "float_chime", "at": 1.15, "pitch": 1.33 }] },
+        { "t": "line", "id": "s2_k3", "who": "toby", "text": "Hahaha! Hehe!", "bg": { "with": "s2_bounce", "at": 0.6 }, "gain": 0.55, "noCaption": true },
+        { "t": "mark", "id": "s2_out", "dur": 0.3, "sfx": [{ "n": "swoosh_up", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "playful",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.45 }],
+      "items": [
+        { "t": "mark", "id": "s3_rise", "dur": 0.8, "sfx": [{ "n": "float_chime", "at": 0.1 }] },
+        { "t": "line", "id": "s3_k1", "who": "toby", "text": "Hehe... haha... guys? I can't stop laughing." },
+        { "t": "line", "id": "s3_m1", "who": "milo", "music": "tense", "text": "Stop laughing! Think of something sad!", "sfx": [{ "n": "string_sting", "at": 0.0 }] },
+        { "t": "line", "id": "s3_k2", "who": "toby", "text": "I'm fine! Kids don't cry!" },
+        { "t": "line", "id": "s3_m2", "who": "milo", "text": "If you cry, you'll sink back down! That's the rule!" },
+        { "t": "line", "id": "s3_n2", "who": "narrator", "card": 2, "text": "In this town, if you cry, you sink back down." },
+        { "t": "mark", "id": "s3_out", "dur": 0.25 }
+      ]
+    },
+    {
+      "id": "s4", "music": "cello_solo",
+      "beds": [{ "n": "wind_soft", "from": "sceneStart", "dur": "scene", "gain": 0.4 }],
+      "items": [
+        { "t": "mark", "id": "s4_wide", "dur": 1.1, "sfx": [{ "n": "bench_creak", "at": 0.4 }, { "n": "dust_puff", "at": 0.45 }] },
+        { "t": "line", "id": "s4_m1", "who": "milo", "text": "Ma'am! Can you help us?" },
+        { "t": "line", "id": "s4_g1", "who": "grandma_dot", "text": "I haven't laughed in nine years, dear. Some weights you have to keep." },
+        { "t": "line", "id": "s4_g2", "who": "grandma_dot", "text": "Harold used to tell the worst jokes." },
+        { "t": "line", "id": "s4_n3", "who": "narrator", "card": 3, "text": "In this town, if you hold someone's hand, you share their weight." },
+        { "t": "mark", "id": "s4_out", "dur": 0.3 }
+      ]
+    },
+    {
+      "id": "s5", "music": "cello_solo",
+      "items": [
+        { "t": "mark", "id": "s5_descend", "dur": 1.5, "sfx": [{ "n": "rope_pull", "at": 0.1 }, { "n": "rope_pull", "at": 0.6 }, { "n": "rope_pull", "at": 1.1 }] },
+        { "t": "line", "id": "s5_k1", "who": "toby", "text": "Please... I don't want to float away." },
+        { "t": "line", "id": "s5_g1", "who": "grandma_dot", "text": "Take my hand, sweetheart." },
+        { "t": "mark", "id": "s5_touch", "dur": 1.2, "sfx": [{ "n": "soft_bell", "at": 0.95 }, { "n": "release", "at": 0.95 }] },
+        { "t": "mark", "id": "s5_transfer", "dur": 2.0, "sfx": [{ "n": "sparkle_up", "at": 0.2 }] },
+        { "t": "line", "id": "s5_g2", "who": "grandma_dot", "music": "warm_swell", "text": "Oh... I feel so light." },
+        { "t": "mark", "id": "s5_out", "dur": 0.3, "sfx": [{ "n": "shimmer_flash", "at": 0.1 }] }
+      ]
+    },
+    {
+      "id": "s6", "music": "warm_swell",
+      "items": [
+        { "t": "line", "id": "s6_k1", "who": "toby", "text": "Tell me a joke, Grandma." },
+        { "t": "line", "id": "s6_g1", "who": "grandma_dot", "text": "Harold had one sock with a hole and one without. He said he was half dressed for every occasion." },
+        { "t": "mark", "id": "s6_laugh", "dur": 1.7, "sfx": [{ "n": "float_chime", "at": 0.2 }, { "n": "tear_chime", "at": 0.8 }, { "n": "tear_chime", "at": 1.3, "pitch": 1.12 }] },
+        { "t": "line", "id": "s6_k2", "who": "toby", "text": "Hahaha! Hahaha!", "bg": { "with": "s6_laugh", "at": 0.0 }, "gain": 0.6, "noCaption": true },
+        { "t": "line", "id": "s6_g3", "who": "grandma_dot", "text": "Ha ha ha! Oh ho ho!", "bg": { "with": "s6_laugh", "at": 0.25 }, "gain": 0.6, "noCaption": true },
+        { "t": "line", "id": "s6_g2", "who": "grandma_dot", "text": "I... I'm laughing. Harold would've loved this.", "sfx": [{ "n": "tear_chime", "at": 0.5, "pitch": 1.26 }] },
+        { "t": "mark", "id": "s6_land", "dur": 1.6, "sfx": [{ "n": "sparkle_up", "at": 0.0 }, { "n": "thump_soft", "at": 1.0 }, { "n": "warm_chime", "at": 1.15 }] }
+      ]
+    },
+    {
+      "id": "s7", "music": "funny_outro",
+      "items": [
+        { "t": "line", "id": "s7_m1", "who": "milo", "text": "Uh... anyone got a joke to bring me down?", "sfx": [{ "n": "float_chime", "at": 0.3 }] },
+        { "t": "line", "id": "s7_n4", "who": "narrator", "text": "In this town, if you watch to the end... you float for one more video.", "sfx": [{ "n": "float_chime", "at": 1.0, "pitch": 1.12 }] },
+        { "t": "mark", "id": "s7_final", "dur": 2.0, "finalCard": true, "sfx": [{ "n": "float_chime", "at": 0.5, "pitch": 1.26 }, { "n": "float_chime", "at": 1.0, "pitch": 1.5 }] }
+      ]
+    }
+  ]
+}

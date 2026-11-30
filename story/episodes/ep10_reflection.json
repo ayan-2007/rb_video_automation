@@ -1,0 +1,323 @@
+{
+  "id": "ep10_reflection",
+  "number": 10,
+  "title": "THE REFLECTION THAT SMILED",
+  "singleVoice": "ref_narrator",
+  "mixStyle": "ref",
+  "lineGap": 0.1,
+  "bed": {
+    "file": "D:/pipeline/cache/ref/sep/htdemucs/elii/no_vocals.wav",
+    "underDb": 12.2,
+    "duckDb": 11.6
+  },
+  "rules": [
+    {
+      "n": 1,
+      "text": "Never smile at your reflection in the Pike's Carnival Mirror Maze.",
+      "card": "",
+      "keys": []
+    }
+  ],
+  "finalRule": {
+    "text": "The mirror is waiting for its next smile.",
+    "card": "",
+    "keys": []
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "music": "cine_suspense",
+      "beds": [
+        {
+          "n": "wind",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.3
+        }
+      ],
+      "items": [
+        {
+          "t": "line",
+          "id": "s1_p1",
+          "who": "clara",
+          "pre": 0.15,
+          "text": "Whatever you do in there... don't smile at the mirrors."
+        },
+        {
+          "t": "line",
+          "id": "s1_t1",
+          "who": "sam",
+          "text": "It's a mirror maze, Pia. What's it gonna do?"
+        },
+        {
+          "t": "line",
+          "id": "s1_n1",
+          "who": "narrator",
+          "text": "Pike's Carnival has one rule. Never smile at your reflection in the Mirror Maze.",
+          "sfx": [
+            {
+              "n": "hollow_note",
+              "at": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "music": "cine_suspense",
+      "beds": [
+        {
+          "n": "lamp_hum",
+          "from": "sceneStart",
+          "dur": "scene",
+          "gain": 0.35
+        }
+      ],
+      "items": [
+        {
+          "t": "mark",
+          "id": "s2_walk",
+          "dur": 1.4,
+          "sfx": [
+            {
+              "n": "door_creak",
+              "at": 0.0,
+              "gain": 0.5
+            },
+            {
+              "n": "footsteps_slow",
+              "at": 0.3,
+              "dur": 1.1
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s2_n1",
+          "who": "narrator",
+          "text": "Every reflection copied him perfectly. Every step. Every blink."
+        },
+        {
+          "t": "line",
+          "id": "s2_t1",
+          "who": "sam",
+          "text": "See? Totally normal.",
+          "sfx": [
+            {
+              "n": "icy_shimmer",
+              "at": 0.9,
+              "gain": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "music": "cine_build",
+      "items": [
+        {
+          "t": "mark",
+          "id": "s3_flicker",
+          "dur": 1.1,
+          "sfx": [
+            {
+              "n": "lamp_flicker",
+              "at": 0.0
+            },
+            {
+              "n": "glitch",
+              "at": 0.3,
+              "gain": 0.5
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s3_n1",
+          "who": "narrator",
+          "text": "Theo stopped smiling. His reflection didn't.",
+          "sfx": [
+            {
+              "n": "string_sting",
+              "at": 1.4
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s3_t1",
+          "who": "sam",
+          "text": "Pia? Pia!"
+        },
+        {
+          "t": "mark",
+          "id": "s3_wave",
+          "dur": 1.5,
+          "sfx": [
+            {
+              "n": "heartbeat",
+              "at": 0.0
+            },
+            {
+              "n": "shadow_click",
+              "at": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "music": "cine_climax",
+      "items": [
+        {
+          "t": "mark",
+          "id": "s4_run",
+          "dur": 1.2,
+          "sfx": [
+            {
+              "n": "footsteps_run",
+              "at": 0.0,
+              "dur": 1.2
+            }
+          ]
+        },
+        {
+          "t": "line",
+          "id": "s4_n1",
+          "who": "narrator",
+          "text": "Every mirror in the maze turned to watch him run.",
+          "sfx": [
+            {
+              "n": "footsteps_run",
+              "at": 0.0,
+              "dur": 2.2,
+              "gain": 0.6
+            }
+          ]
+        },
+        {
+          "t": "mark",
+          "id": "s4_door",
+          "dur": 1.1,
+          "sfx": [
+            {
+              "n": "barrier_thud",
+              "at": 0.1
+            },
+            {
+              "n": "door_creak",
+              "at": 0.2
+            },
+            {
+              "n": "whoosh_down",
+              "at": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "music": "cine_emotional",
+      "items": [
+        {
+          "t": "line",
+          "id": "s5_p1",
+          "who": "clara",
+          "text": "Theo! You were gone for an hour!"
+        },
+        {
+          "t": "line",
+          "id": "s5_t1",
+          "who": "sam",
+          "text": "An hour? I was only in there for a minute."
+        },
+        {
+          "t": "line",
+          "id": "s5_p2",
+          "who": "clara",
+          "text": "Your hands are freezing, Theo."
+        },
+        {
+          "t": "mark",
+          "id": "s5_hug",
+          "dur": 1.3,
+          "sfx": [
+            {
+              "n": "cloth",
+              "at": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "music": "cine_suspense",
+      "items": [
+        {
+          "t": "line",
+          "id": "s6_n1",
+          "who": "narrator",
+          "music": "cine_void",
+          "text": "Pia hugged him tight. She never looked at the mirror behind them."
+        },
+        {
+          "t": "mark",
+          "id": "s6_bang",
+          "dur": 1.6,
+          "sfx": [
+            {
+              "n": "barrier_thud",
+              "at": 0.1,
+              "gain": 0.7
+            },
+            {
+              "n": "barrier_thud",
+              "at": 0.55,
+              "gain": 0.75
+            },
+            {
+              "n": "barrier_thud",
+              "at": 1.0,
+              "gain": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "music": "cine_suspense",
+      "items": [
+        {
+          "t": "line",
+          "id": "s7_n1",
+          "who": "narrator",
+          "text": "Because the boy who walked out... was still smiling. And the mirror is waiting for its next smile.",
+          "sfx": [
+            {
+              "n": "riser",
+              "at": 1.5,
+              "gain": 0.5
+            }
+          ]
+        },
+        {
+          "t": "mark",
+          "id": "s7_end",
+          "dur": 2.6,
+          "sfx": [
+            {
+              "n": "hollow_note",
+              "at": 0.3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

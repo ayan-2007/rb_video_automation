@@ -1,0 +1,87 @@
+{
+  "id": "ep4_shadow_that_stayed",
+  "number": 4,
+  "title": "THE SHADOW THAT STAYED",
+  "rules": [
+    { "n": 1, "text": "In this town, if you walk past someone who needs help, your shadow stays behind.", "card": "If you WALK PAST someone who needs help, your SHADOW STAYS BEHIND.", "keys": ["WALK", "PAST", "SHADOW", "STAYS", "BEHIND."] },
+    { "n": 2, "text": "In this town, a shadow can only return when you do.", "card": "A shadow can ONLY RETURN when YOU DO.", "keys": ["ONLY", "RETURN", "YOU", "DO."] },
+    { "n": 3, "text": "In this town, a person without a shadow slowly fades.", "card": "A person WITHOUT A SHADOW slowly FADES.", "keys": ["WITHOUT", "SHADOW", "FADES."] }
+  ],
+  "finalRule": { "text": "In this town, if you watch to the end, check your shadow tonight.", "card": "CHECK YOUR SHADOW.", "keys": ["CHECK", "YOUR", "SHADOW."] },
+  "scenes": [
+    {
+      "id": "s1", "music": "eerie",
+      "beds": [{ "n": "wind_chime_bed", "from": "sceneStart", "dur": "scene", "gain": 0.35 }],
+      "items": [
+        { "t": "line", "id": "s1_n1", "who": "narrator", "pre": 0.3, "card": 1, "text": "In this town, if you walk past someone who needs help... your shadow stays behind.", "sfx": [{ "n": "quiet_sob", "at": 0.6, "gain": 0.5 }] },
+        { "t": "mark", "id": "s1_out", "dur": 0.4, "sfx": [{ "n": "rewind", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "pizzicato",
+      "beds": [{ "n": "footsteps", "from": "sceneStart", "dur": "scene", "gain": 0.45 }],
+      "items": [
+        { "t": "mark", "id": "s2_walk", "dur": 1.4, "sfx": [{ "n": "quiet_sob", "at": 0.7, "gain": 0.45 }] },
+        { "t": "line", "id": "s2_m1", "who": "milo", "text": "...nothing new on here either." },
+        { "t": "mark", "id": "s2_peel", "dur": 1.9, "sfx": [{ "n": "sticky_stretch", "at": 0.2 }, { "n": "pop", "at": 0.9 }, { "n": "footsteps_soft", "at": 1.0, "dur": 0.8 }] },
+        { "t": "mark", "id": "s2_out", "dur": 0.3, "sfx": [{ "n": "whip", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "panic_playful",
+      "items": [
+        { "t": "mark", "id": "s3_freeze", "dur": 0.7, "sfx": [{ "n": "record_stop", "at": 0.25 }] },
+        { "t": "line", "id": "s3_m1", "who": "milo", "text": "Where's my shadow? SHADOW?!" },
+        { "t": "line", "id": "s3_m2", "who": "milo", "text": "Okay... okay, maybe it's just... in the shade?" },
+        { "t": "mark", "id": "s3_jump", "dur": 1.3, "sfx": [{ "n": "boing", "at": 0.2 }, { "n": "boing", "at": 0.7, "pitch": 0.92 }, { "n": "fail_sting", "at": 1.0 }] },
+        { "t": "line", "id": "s3_m3", "who": "milo", "music": "worried_trill", "text": "That's not mine." },
+        { "t": "line", "id": "s3_n2", "who": "narrator", "card": 2, "text": "In this town, a shadow can only return when you do." },
+        { "t": "mark", "id": "s3_out", "dur": 0.3, "sfx": [{ "n": "whip", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s4", "music": "music_box",
+      "items": [
+        { "t": "mark", "id": "s4_bird", "dur": 1.4, "sfx": [{ "n": "paper_flap", "at": 0.25 }, { "n": "paper_flap", "at": 0.65 }, { "n": "paper_flap", "at": 1.05 }] },
+        { "t": "line", "id": "s4_k1", "who": "toby", "text": "Are you... my shadow?" },
+        { "t": "mark", "id": "s4_nod", "dur": 0.65, "sfx": [{ "n": "soft_bell", "at": 0.15, "gain": 0.45 }] },
+        { "t": "line", "id": "s4_k2", "who": "toby", "text": "Can you stay?" },
+        { "t": "line", "id": "s4_m1", "who": "milo", "text": "Hey, that's... that's mine." },
+        { "t": "line", "id": "s4_n3", "who": "narrator", "card": 3, "text": "In this town, a person without a shadow slowly fades." },
+        { "t": "mark", "id": "s4_out", "dur": 0.35 }
+      ]
+    },
+    {
+      "id": "s5", "music": "keeper_drone",
+      "beds": [{ "n": "lamp_hum", "from": "sceneStart", "dur": "scene", "gain": 0.28 }],
+      "items": [
+        { "t": "mark", "id": "s5_flicker", "dur": 1.1, "sfx": [{ "n": "lamp_flicker", "at": 0.1 }, { "n": "lamp_flicker", "at": 0.45 }, { "n": "lamp_flicker", "at": 0.8 }] },
+        { "t": "line", "id": "s5_p1", "who": "the_architect", "reverb": true, "text": "Eleven years ago, I walked past someone who needed me.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 1.0 }] },
+        { "t": "line", "id": "s5_p2", "who": "the_architect", "reverb": true, "text": "I told myself I'd come back tomorrow.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 0.94 }] },
+        { "t": "line", "id": "s5_p3", "who": "the_architect", "reverb": true, "text": "Tomorrow is the one thing this town doesn't have.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 0.84 }] },
+        { "t": "line", "id": "s5_m1", "who": "milo", "text": "...You made these rules." },
+        { "t": "line", "id": "s5_p4", "who": "the_architect", "reverb": true, "text": "No. I'm the first person who broke one.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 0.75 }] },
+        { "t": "mark", "id": "s5_out", "dur": 0.35, "sfx": [{ "n": "footsteps_run", "at": 0.05, "dur": 0.3 }] }
+      ]
+    },
+    {
+      "id": "s6", "music": "music_box_full",
+      "items": [
+        { "t": "mark", "id": "s6_run", "dur": 1.5, "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 1.35 }] },
+        { "t": "line", "id": "s6_m1", "who": "milo", "text": "Hey. I'm here. What's wrong?" },
+        { "t": "line", "id": "s6_k1", "who": "toby", "text": "My dad forgot to pick me up." },
+        { "t": "line", "id": "s6_m2", "who": "milo", "music": "warm_swell", "text": "Then I'll wait with you. As long as it takes." },
+        { "t": "mark", "id": "s6_return", "dur": 2.4, "sfx": [{ "n": "shadow_click", "at": 0.65 }, { "n": "warm_chime", "at": 0.7 }, { "n": "shadow_click", "at": 1.55, "gain": 0.75 }, { "n": "warm_chime", "at": 1.6, "pitch": 1.12 }, { "n": "shimmer_flash", "at": 2.2 }] }
+      ]
+    },
+    {
+      "id": "s7", "music": "warm_haunting",
+      "items": [
+        { "t": "mark", "id": "s7_sunset", "dur": 1.0, "sfx": [{ "n": "wind_chime", "at": 0.2, "gain": 0.5 }] },
+        { "t": "line", "id": "s7_m1", "who": "milo", "text": "Sunset's pretty tonight." },
+        { "t": "line", "id": "s7_n4", "who": "narrator", "text": "In this town, if you watch to the end... check your shadow tonight.", "sfx": [{ "n": "hollow_note", "at": 1.1 }] },
+        { "t": "mark", "id": "s7_final", "dur": 2.2, "finalCard": true, "sfx": [{ "n": "wind_chime", "at": 1.3, "gain": 0.65 }] }
+      ]
+    }
+  ]
+}

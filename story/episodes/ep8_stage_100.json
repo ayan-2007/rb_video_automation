@@ -1,0 +1,69 @@
+{
+  "id": "ep8_stage_100",
+  "number": 8,
+  "title": "STAGE 100",
+  "singleVoice": "thin_narrator",
+  "mixStyle": "classic",
+  "rules": [{ "n": 1, "text": "The first player to touch the Stage 100 trophy gets one wish.", "card": "", "keys": [] }],
+  "finalRule": { "text": "Stage 100 was never a race.", "card": "", "keys": [] },
+  "scenes": [
+    {
+      "id": "s1", "music": "cine_suspense",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.35 }],
+      "items": [
+        { "t": "line", "id": "s1_n1", "who": "clara", "pre": 0.15, "text": "Ninety-nine stages down. Nobody has ever beaten the last one." },
+        { "t": "line", "id": "s1_k1", "who": "toby", "text": "Then today, somebody will." },
+        { "t": "line", "id": "s1_x1", "who": "narrator", "text": "Legend says the first player to touch the Stage 100 trophy... gets one wish.", "sfx": [{ "n": "hollow_note", "at": 0.8 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "cine_build",
+      "items": [
+        { "t": "mark", "id": "s2_go", "dur": 1.0, "sfx": [{ "n": "ding", "at": 0.0, "gain": 0.5 }, { "n": "ding", "at": 0.33, "gain": 0.5 }, { "n": "ding", "at": 0.66, "pitch": 1.5, "gain": 0.6 }] },
+        { "t": "mark", "id": "s2_jumps", "dur": 2.4, "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 0.5 }, { "n": "slide_whoosh", "at": 0.55 }, { "n": "footsteps_run", "at": 1.0, "dur": 0.4 }, { "n": "slide_whoosh", "at": 1.5 }, { "n": "barrier_thud", "at": 2.1, "gain": 0.5 }] },
+        { "t": "line", "id": "s2_x1", "who": "narrator", "text": "Nova was the fastest player on the server. Kai had failed this obby three hundred and twelve times." },
+        { "t": "line", "id": "s2_k1", "who": "toby", "text": "Three hundred and thirteen. Let's go!" },
+        { "t": "mark", "id": "s2_jump2", "dur": 1.4, "sfx": [{ "n": "slide_whoosh", "at": 0.2 }, { "n": "barrier_thud", "at": 0.9, "gain": 0.5 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "cine_climax",
+      "items": [
+        { "t": "mark", "id": "s3_crumble", "dur": 1.6, "sfx": [{ "n": "glitch", "at": 0.0, "gain": 0.6 }, { "n": "barrier_thud", "at": 0.5 }, { "n": "dust_puff", "at": 0.6 }, { "n": "whoosh_down", "at": 0.8 }] },
+        { "t": "line", "id": "s3_n1", "who": "clara", "text": "Kai! I can't hold on!" },
+        { "t": "line", "id": "s3_x1", "who": "narrator", "music": "cine_void", "text": "One jump from the trophy. One second to choose.", "sfx": [{ "n": "heartbeat", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s4", "music": "cine_build",
+      "items": [
+        { "t": "line", "id": "s4_k1", "who": "toby", "text": "Hold on! I've got you!" },
+        { "t": "mark", "id": "s4_rescue", "dur": 1.8, "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 0.7 }, { "n": "cloth", "at": 0.9 }, { "n": "rope_pull", "at": 1.1, "gain": 0.5 }] },
+        { "t": "line", "id": "s4_n1", "who": "clara", "music": "cine_emotional", "text": "Why did you come back? You could have won." },
+        { "t": "line", "id": "s4_k2", "who": "toby", "text": "Winning alone isn't winning." }
+      ]
+    },
+    {
+      "id": "s5", "music": "cine_swell",
+      "items": [
+        { "t": "mark", "id": "s5_walk", "dur": 1.6, "sfx": [{ "n": "footsteps_soft", "at": 0.0, "dur": 1.4 }] },
+        { "t": "mark", "id": "s5_touch", "dur": 2.2, "sfx": [{ "n": "warm_glow", "at": 0.0 }, { "n": "gong", "at": 0.2, "gain": 0.6 }, { "n": "shimmer_flash", "at": 0.3 }, { "n": "warm_chime", "at": 1.0 }] },
+        { "t": "line", "id": "s5_x1", "who": "narrator", "text": "Three hundred players touched that trophy before them. It never worked. Because Stage 100 was never a race." }
+      ]
+    },
+    {
+      "id": "s6", "music": "cine_dawn",
+      "items": [
+        { "t": "line", "id": "s6_n1", "who": "clara", "text": "So... what's your wish?" },
+        { "t": "line", "id": "s6_k1", "who": "toby", "text": "I already got it." }
+      ]
+    },
+    {
+      "id": "s7", "music": "cine_suspense",
+      "items": [
+        { "t": "line", "id": "s7_x1", "who": "narrator", "text": "And far below... a new player just spawned at Stage 1.", "sfx": [{ "n": "riser", "at": 0.5, "gain": 0.5 }] },
+        { "t": "mark", "id": "s7_end", "dur": 1.5, "sfx": [{ "n": "hollow_note", "at": 0.3 }] }
+      ]
+    }
+  ]
+}

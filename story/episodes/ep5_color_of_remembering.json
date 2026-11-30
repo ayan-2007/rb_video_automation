@@ -1,0 +1,76 @@
+{
+  "id": "ep5_color_of_remembering",
+  "number": 5,
+  "title": "THE COLOR OF REMEMBERING",
+  "rules": [
+    { "n": 1, "text": "In this town, when no one remembers you, you start to turn gray.", "card": "When NO ONE REMEMBERS you, you turn GRAY.", "keys": ["NO", "ONE", "REMEMBERS", "GRAY."] },
+    { "n": 2, "text": "In this town, color only comes back when someone shares a memory out loud.", "card": "Color comes back with a MEMORY said OUT LOUD.", "keys": ["MEMORY", "OUT", "LOUD."] },
+    { "n": 3, "text": "In this town, if the last person who remembers you turns gray, so do you.", "card": "If your LAST REMEMBERER turns gray, SO DO YOU.", "keys": ["LAST", "REMEMBERER", "SO", "DO", "YOU."] }
+  ],
+  "finalRule": { "text": "In this town, if you watch to the end, call someone who still remembers you.", "card": "CALL THEM TONIGHT.", "keys": ["CALL", "THEM", "TONIGHT."] },
+  "scenes": [
+    {
+      "id": "s1", "music": "eerie",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "line", "id": "s1_n1", "who": "narrator", "pre": 0.3, "card": 1, "text": "In this town, when no one remembers you... you start to turn gray.", "sfx": [{ "n": "hollow_note", "at": 0.4 }] },
+        { "t": "mark", "id": "s1_out", "dur": 0.5, "sfx": [{ "n": "rewind", "at": 0.0 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "pizzicato",
+      "beds": [{ "n": "footsteps", "from": "sceneStart", "dur": "scene", "gain": 0.4 }],
+      "items": [
+        { "t": "mark", "id": "s2_walk", "dur": 0.8, "sfx": [{ "n": "ding", "at": 0.3, "gain": 0.6 }] },
+        { "t": "line", "id": "s2_m1", "who": "milo", "text": "Grandma's birthday... today? Ugh. I'll call her next week." },
+        { "t": "mark", "id": "s2_swipe", "dur": 0.9, "sfx": [{ "n": "slide_whoosh", "at": 0.1 }, { "n": "hollow_note", "at": 0.5, "gain": 0.6 }] }
+      ]
+    },
+    {
+      "id": "s3", "music": "sad_piano",
+      "items": [
+        { "t": "mark", "id": "s3_see", "dur": 0.9, "sfx": [{ "n": "record_stop", "at": 0.1 }, { "n": "heartbeat", "at": 0.4 }] },
+        { "t": "line", "id": "s3_m1", "who": "milo", "text": "Grandma?! Why are you... gray?" },
+        { "t": "line", "id": "s3_g1", "who": "grandma_dot", "text": "Oh, it's alright, sweetheart. Everyone's just busy." },
+        { "t": "line", "id": "s3_g2", "who": "grandma_dot", "text": "Nobody has said my name in a very long time." },
+        { "t": "line", "id": "s3_n2", "who": "narrator", "card": 2, "text": "In this town, color only comes back when someone shares a memory... out loud." }
+      ]
+    },
+    {
+      "id": "s4", "music": "panic_playful",
+      "items": [
+        { "t": "line", "id": "s4_m1", "who": "milo", "text": "Okay! Um... you taught me to ride a bike! Right here!", "sfx": [{ "n": "sparkle_up", "at": 1.2 }] },
+        { "t": "line", "id": "s4_g1", "who": "grandma_dot", "text": "You crashed into the fountain. Twice!", "sfx": [{ "n": "warm_chime", "at": 0.2 }] },
+        { "t": "line", "id": "s4_m2", "who": "milo", "text": "And you burned every birthday cake... and we ate them anyway!", "sfx": [{ "n": "sparkle_up", "at": 1.4 }] },
+        { "t": "mark", "id": "s4_hands", "dur": 0.8, "sfx": [{ "n": "record_stop", "at": 0.05 }, { "n": "string_sting", "at": 0.3 }] },
+        { "t": "line", "id": "s4_m3", "who": "milo", "music": "tense_pulse", "text": "Wait... why are MY hands turning gray?" },
+        { "t": "line", "id": "s4_n3", "who": "narrator", "card": 3, "text": "In this town, if the last person who remembers you turns gray... so do you." }
+      ]
+    },
+    {
+      "id": "s5", "music": "tender_piano",
+      "items": [
+        { "t": "line", "id": "s5_g1", "who": "grandma_dot", "rate": 0.95, "text": "Because I'm the only one left who remembers you, Milo.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 1.0 }] },
+        { "t": "line", "id": "s5_g2", "who": "grandma_dot", "rate": 0.95, "text": "Every night, I tell Grandpa's empty chair about you... so you won't disappear.", "sfx": [{ "n": "piano_note", "at": 0.0, "pitch": 0.89 }] },
+        { "t": "line", "id": "s5_m1", "who": "milo", "rate": 0.95, "text": "You've been keeping me here... and I couldn't even call.", "sfx": [{ "n": "tear_chime", "at": 0.8 }] },
+        { "t": "mark", "id": "s5_out", "dur": 0.4, "sfx": [{ "n": "footsteps_soft", "at": 0.0, "dur": 0.4 }] }
+      ]
+    },
+    {
+      "id": "s6", "music": "music_box_full",
+      "items": [
+        { "t": "line", "id": "s6_m1", "who": "milo", "music": "warm_swell", "text": "Happy birthday, Grandma. I'll be here every Sunday. I promise.", "sfx": [{ "n": "candle_pop", "at": 0.9 }, { "n": "candle_pop", "at": 1.3 }, { "n": "candle_pop", "at": 1.7 }] },
+        { "t": "mark", "id": "s6_bloom", "dur": 2.2, "sfx": [{ "n": "warm_glow", "at": 0.1 }, { "n": "shimmer_flash", "at": 0.6 }, { "n": "sparkle_up", "at": 1.0 }, { "n": "warm_chime", "at": 1.5, "pitch": 1.12 }] },
+        { "t": "line", "id": "s6_g1", "who": "grandma_dot", "text": "There you are. There's my colorful boy." }
+      ]
+    },
+    {
+      "id": "s7", "music": "warm_haunting",
+      "items": [
+        { "t": "mark", "id": "s7_sunset", "dur": 0.9, "sfx": [{ "n": "birds", "at": 0.1, "gain": 0.5 }] },
+        { "t": "line", "id": "s7_n4", "who": "narrator", "text": "In this town, if you watch to the end... call someone who still remembers you.", "sfx": [{ "n": "hollow_note", "at": 1.2 }] },
+        { "t": "mark", "id": "s7_final", "dur": 2.2, "finalCard": true, "sfx": [{ "n": "soft_bell", "at": 1.2, "gain": 0.6 }] }
+      ]
+    }
+  ]
+}

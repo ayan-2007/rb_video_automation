@@ -1,0 +1,79 @@
+{
+  "id": "ep7_ten_second_gap",
+  "number": 7,
+  "title": "THE TEN SECOND GAP",
+  "singleVoice": "thin_narrator",
+  "mixStyle": "classic",
+  "rules": [{ "n": 1, "text": "Every night at two, the Blackrock searchlight skips one window for ten seconds.", "card": "", "keys": [] }],
+  "finalRule": { "text": "Some people break out of prison. Some break out of their past.", "card": "", "keys": [] },
+  "scenes": [
+    {
+      "id": "s1", "music": "cine_suspense",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.4 }],
+      "items": [
+        { "t": "line", "id": "s1_j1", "who": "sam", "pre": 0.15, "text": "Every night at two, the searchlight skips our window. Ten seconds. Every single night." },
+        { "t": "line", "id": "s1_r1", "who": "barnabas", "text": "Ten seconds is all we need, kid.", "sfx": [{ "n": "bar_clank", "at": 0.1, "gain": 0.5 }] },
+        { "t": "line", "id": "s1_n1", "who": "narrator", "text": "Nobody has ever escaped Blackrock Prison. Tonight... two people are going to try.", "sfx": [{ "n": "hollow_note", "at": 0.6 }] }
+      ]
+    },
+    {
+      "id": "s2", "music": "cine_suspense",
+      "beds": [{ "n": "tick_bed", "from": "sceneStart", "dur": "scene", "gain": 0.35 }],
+      "items": [
+        { "t": "mark", "id": "s2_clock", "dur": 0.9, "sfx": [{ "n": "string_sting", "at": 0.1 }] },
+        { "t": "line", "id": "s2_r1", "who": "barnabas", "text": "Two o'clock. The vent. Now." },
+        { "t": "mark", "id": "s2_vent", "dur": 1.3, "sfx": [{ "n": "plank_slide", "at": 0.1 }, { "n": "barrier_thud", "at": 0.9 }] },
+        { "t": "line", "id": "s2_j1", "who": "sam", "text": "What if they catch us?" },
+        { "t": "line", "id": "s2_r2", "who": "barnabas", "text": "Then they catch me. Not you." }
+      ]
+    },
+    {
+      "id": "s3", "music": "cine_build",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.45 }],
+      "items": [
+        { "t": "mark", "id": "s3_run", "dur": 1.5, "sfx": [{ "n": "footsteps_run", "at": 0.0, "dur": 1.4 }] },
+        { "t": "line", "id": "s3_n1", "who": "narrator", "text": "Ten seconds of darkness. Forty steps to the wall." },
+        { "t": "line", "id": "s3_j1", "who": "sam", "text": "It's coming back!" },
+        { "t": "line", "id": "s3_r1", "who": "barnabas", "text": "Get down!" },
+        { "t": "mark", "id": "s3_beam", "dur": 1.7, "sfx": [{ "n": "heartbeat", "at": 0.1 }, { "n": "whoosh_down", "at": 0.5, "gain": 0.6 }] }
+      ]
+    },
+    {
+      "id": "s4", "music": "cine_climax",
+      "items": [
+        { "t": "mark", "id": "s4_rope", "dur": 1.1, "sfx": [{ "n": "rope_pull", "at": 0.1 }] },
+        { "t": "mark", "id": "s4_alarm", "dur": 0.9, "sfx": [{ "n": "watch_alarm", "at": 0.0 }, { "n": "static", "at": 0.1, "gain": 0.5 }] },
+        { "t": "line", "id": "s4_p1", "who": "officer_pip", "text": "Freeze! Hands where I can see them!" },
+        { "t": "line", "id": "s4_r1", "who": "barnabas", "text": "Climb, Jax! Don't stop!" },
+        { "t": "line", "id": "s4_j1", "who": "sam", "text": "Come on, grab the rope!" },
+        { "t": "line", "id": "s4_r2", "who": "barnabas", "music": "cine_void", "text": "I'm not coming. This was always your way out. Not mine." }
+      ]
+    },
+    {
+      "id": "s5", "music": "cine_emotional",
+      "items": [
+        { "t": "line", "id": "s5_n1", "who": "narrator", "text": "Jax was locked up for a robbery he didn't commit. Rex knew... because Rex was the one who did it." },
+        { "t": "line", "id": "s5_r1", "who": "barnabas", "text": "I let you take my blame. Now I'm giving you your life back." },
+        { "t": "line", "id": "s5_j1", "who": "sam", "text": "...Rex." },
+        { "t": "line", "id": "s5_r2", "who": "barnabas", "text": "Go." },
+        { "t": "mark", "id": "s5_over", "dur": 0.9, "sfx": [{ "n": "cloth", "at": 0.1 }, { "n": "whoosh_down", "at": 0.3 }] }
+      ]
+    },
+    {
+      "id": "s6", "music": "cine_suspense",
+      "items": [
+        { "t": "line", "id": "s6_p1", "who": "officer_pip", "text": "Where's the other one?" },
+        { "t": "line", "id": "s6_r1", "who": "barnabas", "text": "What other one, officer? It's always been just me." }
+      ]
+    },
+    {
+      "id": "s7", "music": "cine_dawn",
+      "beds": [{ "n": "wind", "from": "sceneStart", "dur": "scene", "gain": 0.3 }],
+      "items": [
+        { "t": "mark", "id": "s7_dawn", "dur": 0.9, "sfx": [{ "n": "birds", "at": 0.2, "gain": 0.5 }] },
+        { "t": "line", "id": "s7_n1", "who": "narrator", "text": "Some people break out of prison. Some break out of their past." },
+        { "t": "mark", "id": "s7_end", "dur": 1.6, "sfx": [{ "n": "whoosh_down", "at": 0.7 }] }
+      ]
+    }
+  ]
+}
