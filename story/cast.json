@@ -1,0 +1,315 @@
+{
+  "narrator": {
+    "id": "narrator",
+    "displayName": "Narrator",
+    "role": "narrator",
+    "personality": "Punchy, playful, and slightly ominous storyteller who hooks viewers in two seconds.",
+    "voice": {
+      "edgeVoice": "en-US-BrianMultilingualNeural",
+      "sapiVoice": "Microsoft Zira Desktop",
+      "speed": 1.28,
+      "pitchSemitones": 4.2
+    },
+    "captionColor": "#FFE14D",
+    "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"]
+  },
+  "characters": [
+    {
+      "id": "milo",
+      "displayName": "Milo",
+      "role": "newcomer",
+      "personality": "Curious newcomer who accidentally tests every rule until he spots the pattern.",
+      "voice": {
+        "edgeVoice": "en-US-BrianMultilingualNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.16,
+        "pitchSemitones": 2.4
+      },
+      "captionColor": "#5CE1E6",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#DFC3A5",
+        "shirtColor": "#1E8B8A",
+        "accentColor": "#F6E7CB",
+        "pantsColor": "#37475A",
+        "shoeColor": "#D95D39",
+        "outfitPattern": "varsity",
+        "hairStyle": "beanie",
+        "hairColor": "#E3742B",
+        "accessory": "backpack",
+        "heightScale": 1.0,
+        "widthScale": 1.0
+      }
+    },
+    {
+      "id": "clara",
+      "displayName": "Clara",
+      "role": "resident",
+      "personality": "Cheerful bakery clerk who panics whenever a newcomer nears a town rule.",
+      "voice": {
+        "edgeVoice": "en-US-EmmaMultilingualNeural",
+        "sapiVoice": "Microsoft Zira Desktop",
+        "speed": 1.17,
+        "pitchSemitones": 1.6
+      },
+      "captionColor": "#FF9F68",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#E7CCB0",
+        "shirtColor": "#D96B6B",
+        "accentColor": "#8ED1B7",
+        "pantsColor": "#58697A",
+        "shoeColor": "#3B3430",
+        "outfitPattern": "apron",
+        "hairStyle": "bun",
+        "hairColor": "#7C452B",
+        "accessory": "glasses",
+        "heightScale": 0.97,
+        "widthScale": 0.96
+      }
+    },
+    {
+      "id": "toby",
+      "displayName": "Toby",
+      "role": "resident",
+      "personality": "Hyper observant neighborhood kid who treats bizarre rules like a playground game.",
+      "voice": {
+        "edgeVoice": "en-US-AnaNeural",
+        "sapiVoice": "Microsoft Zira Desktop",
+        "speed": 1.19,
+        "pitchSemitones": 2.8
+      },
+      "captionColor": "#A3E635",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#E3C4A4",
+        "shirtColor": "#F2C94C",
+        "accentColor": "#2F528F",
+        "pantsColor": "#3A5A78",
+        "shoeColor": "#C93B32",
+        "outfitPattern": "striped",
+        "hairStyle": "backward_cap",
+        "hairColor": "#C93B32",
+        "accessory": "none",
+        "heightScale": 0.78,
+        "widthScale": 0.86
+      }
+    },
+    {
+      "id": "grandma_dot",
+      "displayName": "Grandma Dot",
+      "role": "resident",
+      "personality": "Sweet-spoken elder who knows every old town legend and drops eerie warnings with a smile.",
+      "voice": {
+        "edgeVoice": "en-US-MichelleNeural",
+        "sapiVoice": "Microsoft Zira Desktop",
+        "speed": 1.12,
+        "pitchSemitones": 1.2
+      },
+      "captionColor": "#D8B4FE",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#E8D3BE",
+        "shirtColor": "#9B7EBD",
+        "accentColor": "#F3EDF7",
+        "pantsColor": "#5C5470",
+        "shoeColor": "#3D354B",
+        "outfitPattern": "cardigan",
+        "hairStyle": "bun",
+        "hairColor": "#D6DBE0",
+        "accessory": "glasses",
+        "heightScale": 0.90,
+        "widthScale": 0.98
+      }
+    },
+    {
+      "id": "mayor_bramble",
+      "displayName": "Mayor Bramble",
+      "role": "authority",
+      "personality": "Theatrical mayor who insists the rules keep Bramblebrook 'perfectly harmonious.'",
+      "voice": {
+        "edgeVoice": "en-US-GuyNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.13,
+        "pitchSemitones": 1.1
+      },
+      "captionColor": "#FBBF24",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#D8BCA0",
+        "shirtColor": "#2C2F3E",
+        "accentColor": "#C0392B",
+        "pantsColor": "#1F222E",
+        "shoeColor": "#15171F",
+        "outfitPattern": "suit",
+        "hairStyle": "tophat",
+        "hairColor": "#222633",
+        "accessory": "bowtie",
+        "heightScale": 1.09,
+        "widthScale": 1.08
+      }
+    },
+    {
+      "id": "officer_pip",
+      "displayName": "Officer Pip",
+      "role": "authority",
+      "personality": "Deadpan rule warden who writes tickets for floating, shrinking, and suspicious smiling.",
+      "voice": {
+        "edgeVoice": "en-US-ChristopherNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.14,
+        "pitchSemitones": 1.0
+      },
+      "captionColor": "#60A5FA",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#D4B494",
+        "shirtColor": "#3B5998",
+        "accentColor": "#F3C623",
+        "pantsColor": "#253147",
+        "shoeColor": "#1E2128",
+        "outfitPattern": "uniform",
+        "hairStyle": "cap",
+        "hairColor": "#2A406E",
+        "accessory": "shades_mustache",
+        "heightScale": 1.04,
+        "widthScale": 1.04
+      }
+    },
+    {
+      "id": "sam",
+      "displayName": "Sam",
+      "role": "resident",
+      "personality": "Sarcastic arcade regular who secretly tracks every rule loophole in a notebook.",
+      "voice": {
+        "edgeVoice": "en-US-EricNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.18,
+        "pitchSemitones": 2.2
+      },
+      "captionColor": "#34D399",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#A67C5B",
+        "shirtColor": "#6C4AB6",
+        "accentColor": "#2EC4B6",
+        "pantsColor": "#2B2D42",
+        "shoeColor": "#E63946",
+        "outfitPattern": "hoodie",
+        "hairStyle": "spiky",
+        "hairColor": "#1F1D24",
+        "accessory": "headphones",
+        "heightScale": 0.96,
+        "widthScale": 0.97
+      }
+    },
+    {
+      "id": "chef_bruno",
+      "displayName": "Chef Bruno",
+      "role": "resident",
+      "personality": "Loud, lovable baker who guards the town pastry oven like a vault.",
+      "voice": {
+        "edgeVoice": "en-US-RogerNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.13,
+        "pitchSemitones": 1.3
+      },
+      "captionColor": "#FDE68A",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#DFBC9E",
+        "shirtColor": "#F2F4F7",
+        "accentColor": "#D64545",
+        "pantsColor": "#3A3F4A",
+        "shoeColor": "#22252A",
+        "outfitPattern": "chef",
+        "hairStyle": "chef_hat",
+        "hairColor": "#FFFFFF",
+        "accessory": "mustache",
+        "heightScale": 1.05,
+        "widthScale": 1.14
+      }
+    },
+    {
+      "id": "ms_maple",
+      "displayName": "Ms. Maple",
+      "role": "resident",
+      "personality": "Strict-yet-kind schoolteacher who quizzes everyone on town bylaws before math.",
+      "voice": {
+        "edgeVoice": "en-US-JennyNeural",
+        "sapiVoice": "Microsoft Zira Desktop",
+        "speed": 1.15,
+        "pitchSemitones": 1.7
+      },
+      "captionColor": "#FDBA74",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#C49571",
+        "shirtColor": "#C99A3B",
+        "accentColor": "#F4EFE1",
+        "pantsColor": "#434B54",
+        "shoeColor": "#2E2622",
+        "outfitPattern": "cardigan",
+        "hairStyle": "bob",
+        "hairColor": "#2C1E18",
+        "accessory": "glasses",
+        "heightScale": 0.99,
+        "widthScale": 0.96
+      }
+    },
+    {
+      "id": "barnabas",
+      "displayName": "Barnabas",
+      "role": "resident",
+      "personality": "Grumpy handyman who fixes broken streetlamps and mutters about the Clock Tower.",
+      "voice": {
+        "edgeVoice": "en-US-SteffanNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.12,
+        "pitchSemitones": 1.0
+      },
+      "captionColor": "#FB923C",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#CEAA88",
+        "shirtColor": "#C25943",
+        "accentColor": "#455E7A",
+        "pantsColor": "#3B526B",
+        "shoeColor": "#4A3525",
+        "outfitPattern": "overalls",
+        "hairStyle": "cap",
+        "hairColor": "#4F6D4A",
+        "accessory": "mustache",
+        "heightScale": 1.02,
+        "widthScale": 1.06
+      }
+    },
+    {
+      "id": "the_architect",
+      "displayName": "The Architect",
+      "role": "mystery",
+      "personality": "Enigmatic hooded keeper of the Clock Tower who writes Bramblebrook's rules to test newcomers.",
+      "voice": {
+        "edgeVoice": "en-GB-RyanNeural",
+        "sapiVoice": "Microsoft David Desktop",
+        "speed": 1.12,
+        "pitchSemitones": 1.0
+      },
+      "captionColor": "#FF4D6D",
+      "faces": ["neutral", "talk", "shock", "smile", "scared", "angry"],
+      "appearance": {
+        "skinColor": "#232634",
+        "shirtColor": "#1B1E2B",
+        "accentColor": "#FFE169",
+        "pantsColor": "#141621",
+        "shoeColor": "#0E1018",
+        "outfitPattern": "cloak",
+        "hairStyle": "hood",
+        "hairColor": "#181B29",
+        "accessory": "gold_visor",
+        "heightScale": 1.15,
+        "widthScale": 1.04
+      }
+    }
+  ]
+}

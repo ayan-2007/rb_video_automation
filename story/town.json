@@ -1,0 +1,340 @@
+{
+  "townName": "Bramblebrook",
+  "seriesName": "IN THIS TOWN...",
+  "tagline": "A bright little town where every ordinary habit bends reality.",
+  "visualTheme": "Slightly eerie storybook toy-world: crisp sunlit suburban streets, rolling mossy hills, and playful blocky charm hiding a secret golden clockwork rule-engine underneath.",
+  "colorPalette": {
+    "primary": "#FFE14D",
+    "secondary": "#1E8B8A",
+    "danger": "#FF4757",
+    "mysteryGold": "#FFE169",
+    "skyDayTop": "#6A8CB5",
+    "skyDayBottom": "#B8CBE0",
+    "skySunsetTop": "#566E91",
+    "skySunsetBottom": "#D4BC9C",
+    "skyNightTop": "#161930",
+    "skyNightBottom": "#31284F",
+    "grass": "#4C7A3D",
+    "asphalt": "#383C42",
+    "brick": "#9E533B",
+    "wood": "#7A5B43"
+  },
+  "logo": {
+    "title": "IN THIS TOWN...",
+    "townBadge": "BRAMBLEBROOK",
+    "emblem": "clock_tower_key",
+    "primaryColor": "#FFE14D",
+    "frameColor": "#12151C",
+    "accentColor": "#FF4757"
+  },
+  "locations": [
+    {
+      "id": "town_square",
+      "name": "Bramblebrook Town Square",
+      "description": "Central plaza with a tiered blue-water fountain, the signature Bramblebrook Clock Tower, stone walkways, benches, flowerbeds, and surrounding gabled houses."
+    },
+    {
+      "id": "main_street",
+      "name": "Main Street",
+      "description": "Bustling avenue lined with Bramblebrook Bakery, Pixel Arcade, and Stitch Clothing Shop, black L-shaped streetlamps, zebra crosswalks, and parked blocky cars."
+    },
+    {
+      "id": "house",
+      "name": "Milo's House Interior",
+      "description": "Cozy modular blocky home featuring living room sofa & TV, kitchen counter & fridge, bedroom nook, framed wall art, and sunny windows."
+    },
+    {
+      "id": "school_hall",
+      "name": "Bramblebrook School & Town Hall",
+      "description": "Bright tiled hall with student desks, open notebooks, whiteboard with red announcements, alphabet tiles, wall clock, and speaker podium."
+    },
+    {
+      "id": "park",
+      "name": "Whispering Pine Park",
+      "description": "Lush park lawn with faceted leafy & autumn trees, tiered pines, wooden benches, stepping stones, white picket border, and a shimmering duck pond."
+    },
+    {
+      "id": "spooky_alley",
+      "name": "Cobble Alley & Abandoned Jail",
+      "description": "Narrow brick alley beside a boarded-up red-brick abandoned building with tilted CLOSED sign, barred windows, flickering streetlamp, crates, and weeds."
+    },
+    {
+      "id": "town_entrance",
+      "name": "Town Entrance Road",
+      "description": "Straight asphalt highway cutting through rolling green hills toward the arched 'WELCOME TO BRAMBLEBROOK' wooden-and-gold town sign."
+    },
+    {
+      "id": "control_room",
+      "name": "The Rule Control Room",
+      "description": "Secret subterranean chamber beneath the Clock Tower with glowing golden clockwork core, illuminated rule-board screens, color-coded rule levers, and catwalk."
+    }
+  ],
+  "pastRules": [
+    "In this town, if you tell a lie, you shrink by one inch.",
+    "In this town, if you hide your height, you float straight into the sky.",
+    "In this town, if you whisper a secret, your whole body turns neon glitch.",
+    "In this town, if you watch to the very end, you have to come back tomorrow.",
+    "In this town, if you brag out loud, you float three feet higher.",
+    "In this town, if you whistle after sunset, your shadow sprints away.",
+    "In this town, whenever you think of someone you love, a glowing paper lantern floats out of your pocket.",
+    "In this town, whenever you pretend you are fine, a real raincloud forms right over your head.",
+    "In this town, if you break a promise to someone who raised you, your brightest childhood memory turns to gray dust.",
+    "In this town, if you get locked in Bramblebrook Jail, the cell walls slide one foot closer every minute.",
+    "In this town, if you break a promise, a jail cell grows around you.",
+    "In this town, the cell has no lock.",
+    "In this town, a cell opens only when someone keeps your promise for you.",
+    "In this town, if you watch to the end, you promise to come back tomorrow.",
+    "In this town, if you say sorry, everyone around you freezes for 5 seconds.",
+    "In this town, the person who says sorry can still move.",
+    "In this town, frozen people can't speak, but their thoughts show up.",
+    "In this town, if you watch to the end, someone is waiting for your sorry.",
+    "In this town, if you laugh, you float a little higher.",
+    "In this town, if you cry, you sink back down.",
+    "In this town, if you hold someone's hand, you share their weight.",
+    "In this town, if you watch to the end, you float for one more video.",
+    "In this town, if you walk past someone who needs help, your shadow stays behind.",
+    "In this town, a shadow can only return when you do.",
+    "In this town, a person without a shadow slowly fades.",
+    "In this town, if you watch to the end, check your shadow tonight.",
+    "In this town, when no one remembers you, you start to turn gray.",
+    "In this town, color only comes back when someone shares a memory out loud.",
+    "In this town, if the last person who remembers you turns gray, so do you.",
+    "In this town, if you watch to the end, call someone who still remembers you.",
+    "In this town, when the first snow falls, if someone behind you calls your name, you never turn around.",
+    "In this town, nobody who turned ever says what they saw, because some goodbyes are only yours.",
+    "Every night at two, the Blackrock searchlight skips one window for ten seconds.",
+    "Some people break out of prison. Some break out of their past.",
+    "The first player to touch the Stage 100 trophy gets one wish.",
+    "Stage 100 was never a race.",
+    "Never smile at your reflection in the Pike's Carnival Mirror Maze.",
+    "The mirror is waiting for its next smile.",
+    "Every boat that ever made it home to Gull Island followed one light.",
+    "Some lights guide ships. Some guide people home.",
+    "No train runs after midnight. If one stops for you, never get on.",
+    "Tomorrow, the train comes back for her."
+  ],
+  "episodes": [
+    {
+      "episodeId": "ep_002_5043",
+      "title": "In This Town — Rule #1",
+      "startingRule": "In this town, if you tell a lie, you shrink by one inch.",
+      "rules": [
+        "In this town, if you tell a lie, you shrink by one inch.",
+        "In this town, if you hide your height, you float straight into the sky.",
+        "In this town, if you whisper a secret, your whole body turns neon glitch.",
+        "In this town, if you watch to the very end, you have to come back tomorrow."
+      ],
+      "createdAt": "2026-11-28T13:40:12.394Z"
+    },
+    {
+      "episodeId": "ep_002_tpp_65753",
+      "title": "In This Town — The One-Inch Lie (TPP)",
+      "startingRule": "In this town, if you tell a lie, you shrink by one inch.",
+      "rules": [
+        "In this town, if you tell a lie, you shrink by one inch."
+      ],
+      "createdAt": "2026-11-28T14:01:07.467Z"
+    },
+    {
+      "episodeId": "ep_003_tpp_65753",
+      "title": "In This Town — The One-Inch Lie (TPP)",
+      "startingRule": "In this town, if you tell a lie, you shrink by one inch.",
+      "rules": [
+        "In this town, if you tell a lie, you shrink by one inch."
+      ],
+      "createdAt": "2026-11-28T14:16:24.044Z"
+    },
+    {
+      "episodeId": "ep_004_tpp_83410",
+      "title": "In This Town — The Bragging Balloon (TPP)",
+      "startingRule": "In this town, if you brag out loud, you float three feet higher.",
+      "rules": [
+        "In this town, if you brag out loud, you float three feet higher."
+      ],
+      "createdAt": "2026-11-28T14:21:16.054Z"
+    },
+    {
+      "episodeId": "ep_005_tpp_35660",
+      "title": "In This Town — The Runaway Shadow (TPP)",
+      "startingRule": "In this town, if you whistle after sunset, your shadow sprints away.",
+      "rules": [
+        "In this town, if you whistle after sunset, your shadow sprints away."
+      ],
+      "createdAt": "2026-11-28T14:25:13.294Z"
+    },
+    {
+      "episodeId": "ep_006_blender_36198",
+      "title": "In This Town — My One-Inch Lie (Blender Studio)",
+      "startingRule": "In this town, if you tell a lie, you shrink by one inch.",
+      "rules": [
+        "In this town, if you tell a lie, you shrink by one inch."
+      ],
+      "createdAt": "2026-11-28T15:25:39.094Z"
+    },
+    {
+      "episodeId": "ep_007_studio_63936",
+      "title": "In This Town — The Lantern Pocket",
+      "startingRule": "In this town, whenever you think of someone you love, a glowing paper lantern floats out of your pocket.",
+      "rules": [
+        "In this town, whenever you think of someone you love, a glowing paper lantern floats out of your pocket."
+      ],
+      "createdAt": "2026-11-28T18:24:41.363Z"
+    },
+    {
+      "episodeId": "ep_008_studio_45032",
+      "title": "In This Town — The Personal Raincloud",
+      "startingRule": "In this town, whenever you pretend you are fine, a real raincloud forms right over your head.",
+      "rules": [
+        "In this town, whenever you pretend you are fine, a real raincloud forms right over your head."
+      ],
+      "createdAt": "2026-11-28T18:32:57.554Z"
+    },
+    {
+      "episodeId": "ep_009_studio_31235",
+      "title": "In This Town — The Paper Plane Promise",
+      "startingRule": "In this town, if you break a promise to someone who raised you, your brightest childhood memory turns to gray dust.",
+      "rules": [
+        "In this town, if you break a promise to someone who raised you, your brightest childhood memory turns to gray dust."
+      ],
+      "createdAt": "2026-11-28T18:40:49.490Z"
+    },
+    {
+      "episodeId": "ep_010_studio_11961",
+      "title": "In This Town — Cell Number Seven",
+      "startingRule": "In this town, if you get locked in Bramblebrook Jail, the cell walls slide one foot closer every minute.",
+      "rules": [
+        "In this town, if you get locked in Bramblebrook Jail, the cell walls slide one foot closer every minute."
+      ],
+      "createdAt": "2026-11-28T18:47:34.287Z"
+    },
+    {
+      "episodeId": "ep_011_studio_63936",
+      "title": "In This Town — The Lantern Pocket",
+      "startingRule": "In this town, whenever you think of someone you love, a glowing paper lantern floats out of your pocket.",
+      "rules": [
+        "In this town, whenever you think of someone you love, a glowing paper lantern floats out of your pocket."
+      ],
+      "createdAt": "2026-11-28T18:57:43.780Z"
+    },
+    {
+      "episodeId": "ep1_cell_that_grew",
+      "title": "In This Town — THE CELL THAT GREW",
+      "startingRule": "In this town, if you break a promise, a jail cell grows around you.",
+      "rules": [
+        "In this town, if you break a promise, a jail cell grows around you.",
+        "In this town, the cell has no lock.",
+        "In this town, a cell opens only when someone keeps your promise for you.",
+        "In this town, if you watch to the end, you promise to come back tomorrow."
+      ],
+      "createdAt": "2026-11-29T09:03:35.673Z"
+    },
+    {
+      "episodeId": "ep2_five_second_sorry",
+      "title": "In This Town — THE FIVE-SECOND SORRY",
+      "startingRule": "In this town, if you say sorry, everyone around you freezes for 5 seconds.",
+      "rules": [
+        "In this town, if you say sorry, everyone around you freezes for 5 seconds.",
+        "In this town, the person who says sorry can still move.",
+        "In this town, frozen people can't speak, but their thoughts show up.",
+        "In this town, if you watch to the end, someone is waiting for your sorry."
+      ],
+      "createdAt": "2026-11-29T09:07:20.529Z"
+    },
+    {
+      "episodeId": "ep3_laugh_that_lifts",
+      "title": "In This Town — THE LAUGH THAT LIFTS",
+      "startingRule": "In this town, if you laugh, you float a little higher.",
+      "rules": [
+        "In this town, if you laugh, you float a little higher.",
+        "In this town, if you cry, you sink back down.",
+        "In this town, if you hold someone's hand, you share their weight.",
+        "In this town, if you watch to the end, you float for one more video."
+      ],
+      "createdAt": "2026-11-29T09:12:52.754Z"
+    },
+    {
+      "episodeId": "ep4_shadow_that_stayed",
+      "title": "In This Town — THE SHADOW THAT STAYED",
+      "startingRule": "In this town, if you walk past someone who needs help, your shadow stays behind.",
+      "rules": [
+        "In this town, if you walk past someone who needs help, your shadow stays behind.",
+        "In this town, a shadow can only return when you do.",
+        "In this town, a person without a shadow slowly fades.",
+        "In this town, if you watch to the end, check your shadow tonight."
+      ],
+      "createdAt": "2026-11-29T09:17:25.472Z"
+    },
+    {
+      "episodeId": "ep5_color_of_remembering",
+      "title": "In This Town — THE COLOR OF REMEMBERING",
+      "startingRule": "In this town, when no one remembers you, you start to turn gray.",
+      "rules": [
+        "In this town, when no one remembers you, you start to turn gray.",
+        "In this town, color only comes back when someone shares a memory out loud.",
+        "In this town, if the last person who remembers you turns gray, so do you.",
+        "In this town, if you watch to the end, call someone who still remembers you."
+      ],
+      "createdAt": "2026-11-29T13:44:56.901Z"
+    },
+    {
+      "episodeId": "ep6_dont_turn_around",
+      "title": "In This Town — DON'T TURN AROUND",
+      "startingRule": "In this town, when the first snow falls, if someone behind you calls your name, you never turn around.",
+      "rules": [
+        "In this town, when the first snow falls, if someone behind you calls your name, you never turn around.",
+        "In this town, nobody who turned ever says what they saw, because some goodbyes are only yours."
+      ],
+      "createdAt": "2026-11-29T14:19:09.970Z"
+    },
+    {
+      "episodeId": "ep7_ten_second_gap",
+      "title": "In This Town — THE TEN SECOND GAP",
+      "startingRule": "Every night at two, the Blackrock searchlight skips one window for ten seconds.",
+      "rules": [
+        "Every night at two, the Blackrock searchlight skips one window for ten seconds.",
+        "Some people break out of prison. Some break out of their past."
+      ],
+      "createdAt": "2026-11-29T18:27:54.563Z"
+    },
+    {
+      "episodeId": "ep8_stage_100",
+      "title": "In This Town — STAGE 100",
+      "startingRule": "The first player to touch the Stage 100 trophy gets one wish.",
+      "rules": [
+        "The first player to touch the Stage 100 trophy gets one wish.",
+        "Stage 100 was never a race."
+      ],
+      "createdAt": "2026-11-29T18:26:23.894Z"
+    },
+    {
+      "episodeId": "ep10_reflection",
+      "title": "In This Town — THE REFLECTION THAT SMILED",
+      "startingRule": "Never smile at your reflection in the Pike's Carnival Mirror Maze.",
+      "rules": [
+        "Never smile at your reflection in the Pike's Carnival Mirror Maze.",
+        "The mirror is waiting for its next smile."
+      ],
+      "createdAt": "2026-11-30T10:40:32.581Z"
+    },
+    {
+      "episodeId": "ep9_last_light",
+      "title": "In This Town — THE LAST LIGHT",
+      "startingRule": "Every boat that ever made it home to Gull Island followed one light.",
+      "rules": [
+        "Every boat that ever made it home to Gull Island followed one light.",
+        "Some lights guide ships. Some guide people home."
+      ],
+      "createdAt": "2026-11-30T10:37:18.197Z"
+    },
+    {
+      "episodeId": "ep11_midnight_train",
+      "title": "In This Town — THE MIDNIGHT TRAIN",
+      "startingRule": "No train runs after midnight. If one stops for you, never get on.",
+      "rules": [
+        "No train runs after midnight. If one stops for you, never get on.",
+        "Tomorrow, the train comes back for her."
+      ],
+      "createdAt": "2026-11-30T10:37:16.767Z"
+    }
+  ]
+}
