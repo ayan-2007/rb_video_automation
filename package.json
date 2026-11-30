@@ -1,0 +1,38 @@
+{
+  "name": "in-this-town-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fully automated vertical video pipeline for the 'IN THIS TOWN...' blocky 3D story series",
+  "scripts": {
+    "make": "tsx scripts/make.ts",
+    "world-kit": "tsx scripts/build-world-kit.ts",
+    "render-scene": "tsx scripts/render-scene.ts",
+    "characters": "tsx blender/export.ts",
+    "test-gl": "tsx scripts/test-gl.ts",
+    "qa": "tsx scripts/qa.ts",
+    "studio": "remotion studio scenes/index.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/captions": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/install-whisper-cpp": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547",
+    "three": "0.175.0",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.14.0",
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "@types/three": "0.175.0",
+    "tsx": "4.19.3",
+    "typescript": "5.8.2"
+  }
+}

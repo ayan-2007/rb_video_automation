@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Generated render workspace and final videos
+cache/
+output/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Generated audio masters (rebuilt by the pipeline)
+public/*.wav
+audio/*.mp3
+
+# Third-party reference video screenshots (study material only)
+reference/
+references/Screenshot*.png
+
+# Local environment and OS junk
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
